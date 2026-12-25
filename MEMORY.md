@@ -70,3 +70,8 @@ All confirmed P0 and P1 findings from `analysis/audit_20261225/审计报告.md` 
 ### Still Pending
 - Human/pipeline translation of the frozen v1.1 baseline (`outputs/text_json/all_text_zh_jp.json`).
 - Full 2,260-entry PSARC repack and live runtime verification on Vita3K / PS Vita hardware (rendering, line-wrap, quiz input, save/load, EFC playback).
+
+## 2026-12-25 — Public GitHub Repository & Default Visibility
+
+- Clean repository published as `PUBLIC` at `https://github.com/MoekoSama/xblood-inf-psv-localization` (`main`).
+- User preference recorded in `e:\Gemini\GIT_DEPLOY_GUIDE.md`: future clean localization repos default to `--public` after passing the pre-commit security audit (0 copyrighted assets, 0 secrets).
