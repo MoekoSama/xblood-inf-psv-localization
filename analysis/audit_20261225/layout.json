@@ -1,0 +1,13 @@
+{
+  "manifest_stored": 6185,
+  "manifest_size": 46651,
+  "gaps": 815,
+  "gap_to_8192": 815,
+  "listed_in_block_table": 815,
+  "named_raw": 2260,
+  "itemicon_aligned_before": 539,
+  "first_original_len": 22528,
+  "first_new_len": 22312,
+  "following_offsets_misaligned": 538,
+  "at_risk_controls_unique_records": 414
+}

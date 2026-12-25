@@ -1,0 +1,108 @@
+{
+  "psarc_v14": {
+    "status": "PASS",
+    "orig_entries": 2260,
+    "orig_md5_failures": 0,
+    "manifest_no_trailing_lf": true,
+    "raw_entries_roundtrip": 6,
+    "mini_pack_bytes": 476227
+  },
+  "ypac_v1_v2": {
+    "status": "PASS",
+    "itemicon_539_noop_exact": true,
+    "itemicon_2048_alignment_preserved": true,
+    "tablepack_v2_identity": true
+  },
+  "token_lzss": {
+    "status": "PASS",
+    "samples": [
+      {
+        "file": "item.dat",
+        "plain": 480680,
+        "orig_comp": 97252,
+        "rebuilt_comp": 104514
+      },
+      {
+        "file": "spell.dat",
+        "plain": 23800,
+        "orig_comp": 6706,
+        "rebuilt_comp": 6474
+      },
+      {
+        "file": "alchemy.dat",
+        "plain": 26760,
+        "orig_comp": 14684,
+        "rebuilt_comp": 13478
+      },
+      {
+        "file": "enemy.dat",
+        "plain": 349860,
+        "orig_comp": 51868,
+        "rebuilt_comp": 52126
+      },
+      {
+        "file": "board.dat",
+        "plain": 29900,
+        "orig_comp": 7944,
+        "rebuilt_comp": 7866
+      }
+    ]
+  },
+  "race_dat_regression": {
+    "status": "PASS",
+    "all_8_desc_start_with_bracket": true,
+    "nonempty_identity_writeback_byte_exact": true,
+    "attributes_47_56_preserved": true,
+    "overflow_rejected": true
+  },
+  "negative_security_tests": {
+    "status": "PASS",
+    "rejected_cases": [
+      "drop_@y",
+      "drop_@n",
+      "drop_@r0",
+      "drop_%3r",
+      "break_@%dr",
+      "drop_newline",
+      "duplicate_id",
+      "unknown_id",
+      "embedded_nul",
+      "altered_jp_bypass",
+      "locked_quiz_alias",
+      "locked_race_eng",
+      "eboot_0x1aa670_padding_overflow"
+    ],
+    "eboot_extra_recovered": [
+      "eboot/0x1bea48",
+      "eboot/0x1bf6e8"
+    ]
+  },
+  "text_chinese_injection": {
+    "status": "PASS",
+    "verified_targets": [
+      "event_script.dat",
+      "table_tablepack.dat",
+      "event_information.dat",
+      "event_tutorial.dat",
+      "table_strtbl.gpd",
+      "eboot.bin"
+    ]
+  },
+  "image_pipeline": {
+    "status": "PASS",
+    "all_2243_bgra_noop_byte_identical": true,
+    "fmt7_localized_edit_outside_changed_pixels": 0,
+    "opaque_fmt7_translucent_rejected": true,
+    "extracted_pngs_verified": 11173,
+    "efc_short_frames_documented": 104
+  },
+  "font_pipeline": {
+    "status": "PASS",
+    "asymmetric_u2s_entries": 0,
+    "checks": {
+      "fontdata_font01.exp": "PASS (target=6790, utf8_corpus=2051, asymmetric=0, glyphs=11189)",
+      "fontdata_font02.exp": "PASS (target=6790, utf8_corpus=2051, asymmetric=0, glyphs=11189)",
+      "fontdata_font06.exp": "PASS (target=6790, utf8_corpus=2051, asymmetric=0, glyphs=11189)"
+    }
+  }
+}

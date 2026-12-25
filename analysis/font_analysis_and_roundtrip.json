@@ -1,0 +1,71 @@
+{
+  "exf1_identity_roundtrip": "PASS",
+  "tbl_identity_roundtrip": "PASS",
+  "ttf_source": "C:\\Windows\\Fonts\\msyh.ttc",
+  "gb2312_and_punct_target": 6804,
+  "cp932_verified_slots": 3403,
+  "newly_allocated_slots": 3401,
+  "reclaimed_unused_ibm_slots": 21,
+  "fixed_sjis2004_cp932_collisions": 229,
+  "asymmetric_u2s_entries": 0,
+  "verified_utf8_corpus_chars": 2051,
+  "coverage_percent": 100.0,
+  "fonts": {
+    "fontdata_font01.exp": {
+      "cell": [
+        20,
+        20
+      ],
+      "half_w": 10,
+      "orig_bytes": 3228275,
+      "rebuilt_bytes": 4273777,
+      "orig_glyphs": 7809,
+      "rebuilt_glyphs": 11189,
+      "unified_cjk_glyphs": 6779,
+      "output_path": "outputs/font_demo/fontdata_font01.exp"
+    },
+    "fontdata_font02.exp": {
+      "cell": [
+        18,
+        18
+      ],
+      "half_w": 9,
+      "orig_bytes": 2679859,
+      "rebuilt_bytes": 3399936,
+      "orig_glyphs": 7809,
+      "rebuilt_glyphs": 11189,
+      "unified_cjk_glyphs": 6779,
+      "output_path": "outputs/font_demo/fontdata_font02.exp"
+    },
+    "fontdata_font06.exp": {
+      "cell": [
+        26,
+        26
+      ],
+      "half_w": 13,
+      "orig_bytes": 4352284,
+      "rebuilt_bytes": 6557305,
+      "orig_glyphs": 7809,
+      "rebuilt_glyphs": 11189,
+      "unified_cjk_glyphs": 6779,
+      "output_path": "outputs/font_demo/fontdata_font06.exp"
+    }
+  },
+  "tables": {
+    "table_sjis2uni.tbl": {
+      "orig_pairs": 11529,
+      "rebuilt_pairs": 11219,
+      "path": "outputs/font_demo/table_sjis2uni.tbl"
+    },
+    "table_uni2sjis.tbl": {
+      "orig_pairs": 11529,
+      "rebuilt_pairs": 10854,
+      "path": "outputs/font_demo/table_uni2sjis.tbl"
+    }
+  },
+  "previews": [
+    "outputs/font_demo/preview_original_glyphs.png",
+    "outputs/font_demo/preview_chinese_glyphs_font01.png",
+    "outputs/font_demo/preview_chinese_glyphs_font06.png"
+  ]
+}

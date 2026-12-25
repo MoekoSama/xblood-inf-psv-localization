@@ -1,0 +1,167 @@
+{
+  "schema_version": "1.1",
+  "game": {
+    "title": "迷宮クロスブラッド インフィニティ ULTIMATE",
+    "title_id": "PCSG00398",
+    "content_id": "JP0745-PCSG00398_00-XBLOODINFINITY01",
+    "version": "01.00"
+  },
+  "total_records": 41600,
+  "total_unique_jp": 25880,
+  "total_jp_chars": 516390,
+  "total_locked": 43,
+  "sources": {
+    "event_script": {
+      "file": "by_source/event_script.json",
+      "records": 18897,
+      "unique_jp": 11566,
+      "jp_chars": 232063,
+      "locked": 0,
+      "rebuild_supported": true
+    },
+    "tablepack_item": {
+      "file": "by_source/tablepack_item.json",
+      "records": 5461,
+      "unique_jp": 2144,
+      "jp_chars": 52373,
+      "locked": 0,
+      "rebuild_supported": true
+    },
+    "tablepack_spell": {
+      "file": "by_source/tablepack_spell.json",
+      "records": 236,
+      "unique_jp": 234,
+      "jp_chars": 3783,
+      "locked": 0,
+      "rebuild_supported": true
+    },
+    "tablepack_enemy": {
+      "file": "by_source/tablepack_enemy.json",
+      "records": 1311,
+      "unique_jp": 775,
+      "jp_chars": 9586,
+      "locked": 0,
+      "rebuild_supported": true
+    },
+    "tablepack_board": {
+      "file": "by_source/tablepack_board.json",
+      "records": 260,
+      "unique_jp": 215,
+      "jp_chars": 6567,
+      "locked": 0,
+      "rebuild_supported": true
+    },
+    "tablepack_talkmes": {
+      "file": "by_source/tablepack_talkmes.json",
+      "records": 2452,
+      "unique_jp": 1678,
+      "jp_chars": 27755,
+      "locked": 0,
+      "rebuild_supported": true
+    },
+    "tablepack_enemytalk": {
+      "file": "by_source/tablepack_enemytalk.json",
+      "records": 2903,
+      "unique_jp": 1154,
+      "jp_chars": 27871,
+      "locked": 0,
+      "rebuild_supported": true
+    },
+    "tablepack_job": {
+      "file": "by_source/tablepack_job.json",
+      "records": 92,
+      "unique_jp": 82,
+      "jp_chars": 2273,
+      "locked": 0,
+      "rebuild_supported": true
+    },
+    "tablepack_race": {
+      "file": "by_source/tablepack_race.json",
+      "records": 32,
+      "unique_jp": 32,
+      "jp_chars": 600,
+      "locked": 8,
+      "rebuild_supported": true
+    },
+    "tablepack_floor": {
+      "file": "by_source/tablepack_floor.json",
+      "records": 294,
+      "unique_jp": 123,
+      "jp_chars": 1453,
+      "locked": 0,
+      "rebuild_supported": true
+    },
+    "tablepack_preset": {
+      "file": "by_source/tablepack_preset.json",
+      "records": 4080,
+      "unique_jp": 2960,
+      "jp_chars": 10828,
+      "locked": 0,
+      "rebuild_supported": true
+    },
+    "tablepack_presetalign": {
+      "file": "by_source/tablepack_presetalign.json",
+      "records": 150,
+      "unique_jp": 150,
+      "jp_chars": 594,
+      "locked": 0,
+      "rebuild_supported": true
+    },
+    "tablepack_spIcon": {
+      "file": "by_source/tablepack_spIcon.json",
+      "records": 64,
+      "unique_jp": 64,
+      "jp_chars": 412,
+      "locked": 0,
+      "rebuild_supported": true
+    },
+    "event_information": {
+      "file": "by_source/event_information.json",
+      "records": 642,
+      "unique_jp": 455,
+      "jp_chars": 17752,
+      "locked": 0,
+      "rebuild_supported": true
+    },
+    "event_tutorial": {
+      "file": "by_source/event_tutorial.json",
+      "records": 579,
+      "unique_jp": 575,
+      "jp_chars": 16480,
+      "locked": 0,
+      "rebuild_supported": true
+    },
+    "table_strtbl": {
+      "file": "by_source/table_strtbl.json",
+      "records": 1804,
+      "unique_jp": 1769,
+      "jp_chars": 89345,
+      "locked": 0,
+      "rebuild_supported": true
+    },
+    "eboot_ui": {
+      "file": "by_source/eboot_ui.json",
+      "records": 2238,
+      "unique_jp": 2027,
+      "jp_chars": 15045,
+      "locked": 35,
+      "rebuild_supported": true
+    },
+    "trophy_sfm": {
+      "file": "by_source/trophy_sfm.json",
+      "records": 102,
+      "unique_jp": 102,
+      "jp_chars": 1522,
+      "locked": 0,
+      "rebuild_supported": false
+    },
+    "param_sfo": {
+      "file": "by_source/param_sfo.json",
+      "records": 3,
+      "unique_jp": 3,
+      "jp_chars": 88,
+      "locked": 0,
+      "rebuild_supported": false
+    }
+  }
+}

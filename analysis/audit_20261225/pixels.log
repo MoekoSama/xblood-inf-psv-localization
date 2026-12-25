@@ -1,0 +1,34 @@
+{
+  "counts": {
+    "loose_exg_files": 1066,
+    "exg_frames": 8076,
+    "fmt_0_f2_0": 2238,
+    "bgra_row_padding": 0,
+    "rgba_compared": 8076,
+    "fmt_7_f2_0": 144,
+    "bmp_top_down": 5833,
+    "bmp_width_padded": 364,
+    "bmp_row_padding": 0,
+    "fmt_0_f2_1": 5,
+    "fmt_7_f2_1": 5689,
+    "header_crop_outside_canvas": 364,
+    "decoded_vs_crop_size": 364,
+    "bgra_tail_frames": 956,
+    "bgra_tail_bytes_8": 595,
+    "bgra_nonzero_tail": 529,
+    "bgra_tail_bytes_4": 183,
+    "ypac_exg_files": 5195,
+    "fully_transparent_frames": 12,
+    "nonzero_crop_offset": 1369,
+    "bgra_tail_bytes_12": 178,
+    "exg_container_tail": 539,
+    "sce_sys_png": 53,
+    "native_byte_equal": 104,
+    "trophy_png": 51
+  },
+  "manifest_rows": 8180,
+  "expected_outputs": 8180,
+  "actual_pngs": 8180,
+  "scope": "Independent struct/numpy pixel reconstruction; PNG RGBA includes transparent RGB; no runtime rendering check."
+}
+error_count=0

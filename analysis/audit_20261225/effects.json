@@ -1,0 +1,24 @@
+{
+  "counts": {
+    "files": 104,
+    "strict_parser_rejects": 104,
+    "frames": 3097,
+    "f2_1": 2899,
+    "decoded_and_compared": 2993,
+    "short_frames": 104,
+    "unknown_visible_indices": 410,
+    "outside_entry_next4_zero": 101,
+    "all_blocks_raw": 104,
+    "f2_0": 198
+  },
+  "missing_visible_pixels_per_final_frame": {
+    "4": 99,
+    "3": 4,
+    "2": 1
+  },
+  "eboot_path_offsets": [
+    "0x1aa3b8",
+    "0x1aeefc",
+    "0x1b0308"
+  ]
+}

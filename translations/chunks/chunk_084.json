@@ -1,0 +1,1804 @@
+[
+  {
+    "id": "trophy/id_001/detail",
+    "source_file": "sce_sys/trophy/NPWR06848_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy.detail",
+    "jp": "特務隊エクスに入隊しました。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "ecdd7af321608253",
+    "meta": {
+      "trophy_id": "001",
+      "xml_tag": "detail"
+    }
+  },
+  {
+    "id": "trophy/id_002/name",
+    "source_file": "sce_sys/trophy/NPWR06848_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy.name",
+    "jp": "暗躍する黒騎士",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "848a1354a47be3b6",
+    "meta": {
+      "trophy_id": "002",
+      "xml_tag": "name"
+    }
+  },
+  {
+    "id": "trophy/id_002/detail",
+    "source_file": "sce_sys/trophy/NPWR06848_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy.detail",
+    "jp": "任務「女子高生グループ失踪事件」を完了しました。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "5281afa9efe40882",
+    "meta": {
+      "trophy_id": "002",
+      "xml_tag": "detail"
+    }
+  },
+  {
+    "id": "trophy/id_003/name",
+    "source_file": "sce_sys/trophy/NPWR06848_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy.name",
+    "jp": "アイオン壊滅",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "5583c5dce8796894",
+    "meta": {
+      "trophy_id": "003",
+      "xml_tag": "name"
+    }
+  },
+  {
+    "id": "trophy/id_003/detail",
+    "source_file": "sce_sys/trophy/NPWR06848_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy.detail",
+    "jp": "任務「地下婚活パーティ阻止指令」を完了しました。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "a3dee91bd78b7041",
+    "meta": {
+      "trophy_id": "003",
+      "xml_tag": "detail"
+    }
+  },
+  {
+    "id": "trophy/id_004/name",
+    "source_file": "sce_sys/trophy/NPWR06848_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy.name",
+    "jp": "恐るべき精神攻撃",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "c90222309e34add2",
+    "meta": {
+      "trophy_id": "004",
+      "xml_tag": "name"
+    }
+  },
+  {
+    "id": "trophy/id_004/detail",
+    "source_file": "sce_sys/trophy/NPWR06848_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy.detail",
+    "jp": "任務「心の処刑人　討伐任務」を完了しました。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "7d7a9da2f853d4db",
+    "meta": {
+      "trophy_id": "004",
+      "xml_tag": "detail"
+    }
+  },
+  {
+    "id": "trophy/id_005/name",
+    "source_file": "sce_sys/trophy/NPWR06848_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy.name",
+    "jp": "地下王国の太子様",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "982abf54307b5ec4",
+    "meta": {
+      "trophy_id": "005",
+      "xml_tag": "name"
+    }
+  },
+  {
+    "id": "trophy/id_005/detail",
+    "source_file": "sce_sys/trophy/NPWR06848_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy.detail",
+    "jp": "任務「太子の復活　阻止任務」を完了しました。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "19a7370a824793c3",
+    "meta": {
+      "trophy_id": "005",
+      "xml_tag": "detail"
+    }
+  },
+  {
+    "id": "trophy/id_006/name",
+    "source_file": "sce_sys/trophy/NPWR06848_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy.name",
+    "jp": "廃墟の奥の楽園",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "e61b8c0b7a0b7e53",
+    "meta": {
+      "trophy_id": "006",
+      "xml_tag": "name"
+    }
+  },
+  {
+    "id": "trophy/id_006/detail",
+    "source_file": "sce_sys/trophy/NPWR06848_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy.detail",
+    "jp": "任務「イルカの楽園　調査任務」を完了しました。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "b128f47937cb4498",
+    "meta": {
+      "trophy_id": "006",
+      "xml_tag": "detail"
+    }
+  },
+  {
+    "id": "trophy/id_007/name",
+    "source_file": "sce_sys/trophy/NPWR06848_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy.name",
+    "jp": "災い呼びし赤き狐",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "0c7246a70559c97e",
+    "meta": {
+      "trophy_id": "007",
+      "xml_tag": "name"
+    }
+  },
+  {
+    "id": "trophy/id_007/detail",
+    "source_file": "sce_sys/trophy/NPWR06848_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy.detail",
+    "jp": "任務「国に祟りし者　封印任務」を完了しました。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "748deb111b2b702c",
+    "meta": {
+      "trophy_id": "007",
+      "xml_tag": "detail"
+    }
+  },
+  {
+    "id": "trophy/id_008/name",
+    "source_file": "sce_sys/trophy/NPWR06848_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy.name",
+    "jp": "狂気の監獄",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "8902109992099d11",
+    "meta": {
+      "trophy_id": "008",
+      "xml_tag": "name"
+    }
+  },
+  {
+    "id": "trophy/id_008/detail",
+    "source_file": "sce_sys/trophy/NPWR06848_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy.detail",
+    "jp": "任務「刑務所長　討伐任務」を完了しました。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "283ecb0c9f04feb3",
+    "meta": {
+      "trophy_id": "008",
+      "xml_tag": "detail"
+    }
+  },
+  {
+    "id": "trophy/id_009/name",
+    "source_file": "sce_sys/trophy/NPWR06848_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy.name",
+    "jp": "開かれた真実への扉",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "c1b38913551a0336",
+    "meta": {
+      "trophy_id": "009",
+      "xml_tag": "name"
+    }
+  },
+  {
+    "id": "trophy/id_009/detail",
+    "source_file": "sce_sys/trophy/NPWR06848_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy.detail",
+    "jp": "Ⅹブラッドを使用し、封印されていた扉を開きました。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "51ac345d552fb895",
+    "meta": {
+      "trophy_id": "009",
+      "xml_tag": "detail"
+    }
+  },
+  {
+    "id": "trophy/id_010/name",
+    "source_file": "sce_sys/trophy/NPWR06848_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy.name",
+    "jp": "黒騎士の最期",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "b635dfdf4d4294ca",
+    "meta": {
+      "trophy_id": "010",
+      "xml_tag": "name"
+    }
+  },
+  {
+    "id": "trophy/id_010/detail",
+    "source_file": "sce_sys/trophy/NPWR06848_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy.detail",
+    "jp": "任務「天羽ヴェルン阻止指令」を完了しました。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "315354fca7e2fec1",
+    "meta": {
+      "trophy_id": "010",
+      "xml_tag": "detail"
+    }
+  },
+  {
+    "id": "trophy/id_011/name",
+    "source_file": "sce_sys/trophy/NPWR06848_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy.name",
+    "jp": "残された希望",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "dd64a6a7f5316403",
+    "meta": {
+      "trophy_id": "011",
+      "xml_tag": "name"
+    }
+  },
+  {
+    "id": "trophy/id_011/detail",
+    "source_file": "sce_sys/trophy/NPWR06848_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy.detail",
+    "jp": "ゲームをクリアしました。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "977b8e3235822bc3",
+    "meta": {
+      "trophy_id": "011",
+      "xml_tag": "detail"
+    }
+  },
+  {
+    "id": "trophy/id_012/name",
+    "source_file": "sce_sys/trophy/NPWR06848_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy.name",
+    "jp": "相・死・相・愛",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "7c45f99e1576902e",
+    "meta": {
+      "trophy_id": "012",
+      "xml_tag": "name"
+    }
+  },
+  {
+    "id": "trophy/id_012/detail",
+    "source_file": "sce_sys/trophy/NPWR06848_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy.detail",
+    "jp": "任務「アイオン幹部逮捕指令」を完了しました。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "26ea2439405a8c56",
+    "meta": {
+      "trophy_id": "012",
+      "xml_tag": "detail"
+    }
+  },
+  {
+    "id": "trophy/id_013/name",
+    "source_file": "sce_sys/trophy/NPWR06848_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy.name",
+    "jp": "７つの手",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "f98d7a887cfd448d",
+    "meta": {
+      "trophy_id": "013",
+      "xml_tag": "name"
+    }
+  },
+  {
+    "id": "trophy/id_013/detail",
+    "source_file": "sce_sys/trophy/NPWR06848_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy.detail",
+    "jp": "任務「セブンハンド排除指令」を完了しました。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "b45cb50990d8db5b",
+    "meta": {
+      "trophy_id": "013",
+      "xml_tag": "detail"
+    }
+  },
+  {
+    "id": "trophy/id_014/name",
+    "source_file": "sce_sys/trophy/NPWR06848_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy.name",
+    "jp": "カレーファン",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "d2ff9cf6f68d34be",
+    "meta": {
+      "trophy_id": "014",
+      "xml_tag": "name"
+    }
+  },
+  {
+    "id": "trophy/id_014/detail",
+    "source_file": "sce_sys/trophy/NPWR06848_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy.detail",
+    "jp": "任務「まぼろしのカレー」を完了しました。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "4f8ce532cfe2e12f",
+    "meta": {
+      "trophy_id": "014",
+      "xml_tag": "detail"
+    }
+  },
+  {
+    "id": "trophy/id_015/name",
+    "source_file": "sce_sys/trophy/NPWR06848_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy.name",
+    "jp": "カレーマニア",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "52ba1c9c463e1d7d",
+    "meta": {
+      "trophy_id": "015",
+      "xml_tag": "name"
+    }
+  },
+  {
+    "id": "trophy/id_015/detail",
+    "source_file": "sce_sys/trophy/NPWR06848_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy.detail",
+    "jp": "飲むカレーを売っている全ての自販機で、飲むカレーを購入しました。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "bfe9aabc743fd13e",
+    "meta": {
+      "trophy_id": "015",
+      "xml_tag": "detail"
+    }
+  },
+  {
+    "id": "trophy/id_016/name",
+    "source_file": "sce_sys/trophy/NPWR06848_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy.name",
+    "jp": "ＸＰＤ外部協力者",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "d599b7010e9c2394",
+    "meta": {
+      "trophy_id": "016",
+      "xml_tag": "name"
+    }
+  },
+  {
+    "id": "trophy/id_016/detail",
+    "source_file": "sce_sys/trophy/NPWR06848_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy.detail",
+    "jp": "任務「ＸＰＤ一般支援要請」を完了しました。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "8de387b3b555c651",
+    "meta": {
+      "trophy_id": "016",
+      "xml_tag": "detail"
+    }
+  },
+  {
+    "id": "trophy/id_017/name",
+    "source_file": "sce_sys/trophy/NPWR06848_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy.name",
+    "jp": "謎多き収集家",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "d5cb540f8c4b4273",
+    "meta": {
+      "trophy_id": "017",
+      "xml_tag": "name"
+    }
+  },
+  {
+    "id": "trophy/id_017/detail",
+    "source_file": "sce_sys/trophy/NPWR06848_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy.detail",
+    "jp": "初めてソウルリバースにソウルトークンを渡しました。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "da0eb2a78da0c8a5",
+    "meta": {
+      "trophy_id": "017",
+      "xml_tag": "detail"
+    }
+  },
+  {
+    "id": "trophy/id_018/name",
+    "source_file": "sce_sys/trophy/NPWR06848_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy.name",
+    "jp": "自販機デビュー",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "a4d8011c05eb94f7",
+    "meta": {
+      "trophy_id": "018",
+      "xml_tag": "name"
+    }
+  },
+  {
+    "id": "trophy/id_018/detail",
+    "source_file": "sce_sys/trophy/NPWR06848_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy.detail",
+    "jp": "初めて自販機でドリンクを購入しました。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "1bb51498ed52e0d1",
+    "meta": {
+      "trophy_id": "018",
+      "xml_tag": "detail"
+    }
+  },
+  {
+    "id": "trophy/id_019/name",
+    "source_file": "sce_sys/trophy/NPWR06848_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy.name",
+    "jp": "蛇口デビュー",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "9cc474c43f5f0fba",
+    "meta": {
+      "trophy_id": "019",
+      "xml_tag": "name"
+    }
+  },
+  {
+    "id": "trophy/id_019/detail",
+    "source_file": "sce_sys/trophy/NPWR06848_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy.detail",
+    "jp": "初めて蛇口で水を飲みました。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "2b2270890ea59af8",
+    "meta": {
+      "trophy_id": "019",
+      "xml_tag": "detail"
+    }
+  },
+  {
+    "id": "trophy/id_020/name",
+    "source_file": "sce_sys/trophy/NPWR06848_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy.name",
+    "jp": "シズラーポイントデビュー",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "c4012554e8380195",
+    "meta": {
+      "trophy_id": "020",
+      "xml_tag": "name"
+    }
+  },
+  {
+    "id": "trophy/id_020/detail",
+    "source_file": "sce_sys/trophy/NPWR06848_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy.detail",
+    "jp": "初めてシズラーポイントに接触しました。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "30137831d9c02378",
+    "meta": {
+      "trophy_id": "020",
+      "xml_tag": "detail"
+    }
+  },
+  {
+    "id": "trophy/id_021/name",
+    "source_file": "sce_sys/trophy/NPWR06848_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy.name",
+    "jp": "水中デビュー",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "5805775631e8af4f",
+    "meta": {
+      "trophy_id": "021",
+      "xml_tag": "name"
+    }
+  },
+  {
+    "id": "trophy/id_021/detail",
+    "source_file": "sce_sys/trophy/NPWR06848_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy.detail",
+    "jp": "初めて水の中に進入しました。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "0997ac44538576f7",
+    "meta": {
+      "trophy_id": "021",
+      "xml_tag": "detail"
+    }
+  },
+  {
+    "id": "trophy/id_022/name",
+    "source_file": "sce_sys/trophy/NPWR06848_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy.name",
+    "jp": "キケンな初詣",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "bba8affa72227bc1",
+    "meta": {
+      "trophy_id": "022",
+      "xml_tag": "name"
+    }
+  },
+  {
+    "id": "trophy/id_022/detail",
+    "source_file": "sce_sys/trophy/NPWR06848_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy.detail",
+    "jp": "葵神宮の本殿に参詣し、ムラマサ☆ラビットを討伐しました。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "d092692f72f2a963",
+    "meta": {
+      "trophy_id": "022",
+      "xml_tag": "detail"
+    }
+  },
+  {
+    "id": "trophy/id_023/name",
+    "source_file": "sce_sys/trophy/NPWR06848_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy.name",
+    "jp": "Ｕｌｔｉｍａｔｅ　Ａｂｙｓｓ",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "51d143ad09ca4192",
+    "meta": {
+      "trophy_id": "023",
+      "xml_tag": "name"
+    }
+  },
+  {
+    "id": "trophy/id_023/detail",
+    "source_file": "sce_sys/trophy/NPWR06848_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy.detail",
+    "jp": "任務「オメガフィールド掃討指令」を完了しました。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "446d8f2c43aea9bf",
+    "meta": {
+      "trophy_id": "023",
+      "xml_tag": "detail"
+    }
+  },
+  {
+    "id": "trophy/id_024/name",
+    "source_file": "sce_sys/trophy/NPWR06848_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy.name",
+    "jp": "手配異形駆除完了",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "1d2cdfc79c2fa074",
+    "meta": {
+      "trophy_id": "024",
+      "xml_tag": "name"
+    }
+  },
+  {
+    "id": "trophy/id_024/detail",
+    "source_file": "sce_sys/trophy/NPWR06848_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy.detail",
+    "jp": "指名手配異形を全て退治しました。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "40bb5bd4b3eee8c3",
+    "meta": {
+      "trophy_id": "024",
+      "xml_tag": "detail"
+    }
+  },
+  {
+    "id": "trophy/id_025/name",
+    "source_file": "sce_sys/trophy/NPWR06848_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy.name",
+    "jp": "ロッカーの中は白亜紀",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "87fbe5420ae708c3",
+    "meta": {
+      "trophy_id": "025",
+      "xml_tag": "name"
+    }
+  },
+  {
+    "id": "trophy/id_025/detail",
+    "source_file": "sce_sys/trophy/NPWR06848_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy.detail",
+    "jp": "ロッカーに潜む恐竜をすべて倒しました。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "5bad8af1cec9aef9",
+    "meta": {
+      "trophy_id": "025",
+      "xml_tag": "detail"
+    }
+  },
+  {
+    "id": "trophy/id_026/name",
+    "source_file": "sce_sys/trophy/NPWR06848_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy.name",
+    "jp": "スタンプラリー完走",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "40f9b2489921e0ac",
+    "meta": {
+      "trophy_id": "026",
+      "xml_tag": "name"
+    }
+  },
+  {
+    "id": "trophy/id_026/detail",
+    "source_file": "sce_sys/trophy/NPWR06848_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy.detail",
+    "jp": "無限迷宮Ωのスタンプラリーを完走しました。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "f50a407cffc921aa",
+    "meta": {
+      "trophy_id": "026",
+      "xml_tag": "detail"
+    }
+  },
+  {
+    "id": "trophy/id_027/name",
+    "source_file": "sce_sys/trophy/NPWR06848_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy.name",
+    "jp": "１００万ＧＰ突破",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "9de4ec30158efadf",
+    "meta": {
+      "trophy_id": "027",
+      "xml_tag": "name"
+    }
+  },
+  {
+    "id": "trophy/id_027/detail",
+    "source_file": "sce_sys/trophy/NPWR06848_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy.detail",
+    "jp": "功績値が１００万ＧＰを突破しました。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "b2c44834a3addec8",
+    "meta": {
+      "trophy_id": "027",
+      "xml_tag": "detail"
+    }
+  },
+  {
+    "id": "trophy/id_028/name",
+    "source_file": "sce_sys/trophy/NPWR06848_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy.name",
+    "jp": "一般エクス隊員",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "ae75b12d57002b23",
+    "meta": {
+      "trophy_id": "028",
+      "xml_tag": "name"
+    }
+  },
+  {
+    "id": "trophy/id_028/detail",
+    "source_file": "sce_sys/trophy/NPWR06848_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy.detail",
+    "jp": "レベルキャップ（Ｌｖ７）が解放されました。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "1ddd7b413c09202e",
+    "meta": {
+      "trophy_id": "028",
+      "xml_tag": "detail"
+    }
+  },
+  {
+    "id": "trophy/id_029/name",
+    "source_file": "sce_sys/trophy/NPWR06848_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy.name",
+    "jp": "歴戦エクス隊員",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "b7bd6a7855904366",
+    "meta": {
+      "trophy_id": "029",
+      "xml_tag": "name"
+    }
+  },
+  {
+    "id": "trophy/id_029/detail",
+    "source_file": "sce_sys/trophy/NPWR06848_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy.detail",
+    "jp": "レベルキャップ（Ｌｖ１５）が解放されました。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "529e27b204d1a74f",
+    "meta": {
+      "trophy_id": "029",
+      "xml_tag": "detail"
+    }
+  },
+  {
+    "id": "trophy/id_030/name",
+    "source_file": "sce_sys/trophy/NPWR06848_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy.name",
+    "jp": "熟練エクス隊員",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "ee4f3c3523166a00",
+    "meta": {
+      "trophy_id": "030",
+      "xml_tag": "name"
+    }
+  },
+  {
+    "id": "trophy/id_030/detail",
+    "source_file": "sce_sys/trophy/NPWR06848_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy.detail",
+    "jp": "レベルキャップ（Ｌｖ２７）が解放されました。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "531bf790914e5082",
+    "meta": {
+      "trophy_id": "030",
+      "xml_tag": "detail"
+    }
+  },
+  {
+    "id": "trophy/id_031/name",
+    "source_file": "sce_sys/trophy/NPWR06848_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy.name",
+    "jp": "Ｓ級エクス隊員",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "f08e50c5aad38c11",
+    "meta": {
+      "trophy_id": "031",
+      "xml_tag": "name"
+    }
+  },
+  {
+    "id": "trophy/id_031/detail",
+    "source_file": "sce_sys/trophy/NPWR06848_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy.detail",
+    "jp": "レベルキャップ（Ｌｖ３９）が解放されました。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "8da73076cf650711",
+    "meta": {
+      "trophy_id": "031",
+      "xml_tag": "detail"
+    }
+  },
+  {
+    "id": "trophy/id_032/name",
+    "source_file": "sce_sys/trophy/NPWR06848_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy.name",
+    "jp": "伝説級エクス隊員",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "aa317399fbf87e9b",
+    "meta": {
+      "trophy_id": "032",
+      "xml_tag": "name"
+    }
+  },
+  {
+    "id": "trophy/id_032/detail",
+    "source_file": "sce_sys/trophy/NPWR06848_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy.detail",
+    "jp": "レベルキャップ（Ｌｖ５５）が解放されました。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "d80eacee75650aef",
+    "meta": {
+      "trophy_id": "032",
+      "xml_tag": "detail"
+    }
+  },
+  {
+    "id": "trophy/id_033/name",
+    "source_file": "sce_sys/trophy/NPWR06848_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy.name",
+    "jp": "収集任務の開始",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "e190e624554c48c2",
+    "meta": {
+      "trophy_id": "033",
+      "xml_tag": "name"
+    }
+  },
+  {
+    "id": "trophy/id_033/detail",
+    "source_file": "sce_sys/trophy/NPWR06848_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy.detail",
+    "jp": "初めてアイテム収集任務を完了しました",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "7552e012cc910d67",
+    "meta": {
+      "trophy_id": "033",
+      "xml_tag": "detail"
+    }
+  },
+  {
+    "id": "trophy/id_034/name",
+    "source_file": "sce_sys/trophy/NPWR06848_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy.name",
+    "jp": "収集任務の完了",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "e4e2b4ddf4cbcc7e",
+    "meta": {
+      "trophy_id": "034",
+      "xml_tag": "name"
+    }
+  },
+  {
+    "id": "trophy/id_034/detail",
+    "source_file": "sce_sys/trophy/NPWR06848_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy.detail",
+    "jp": "全てのアイテム収集任務を完了しました",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "32fe41a3a07a3c83",
+    "meta": {
+      "trophy_id": "034",
+      "xml_tag": "detail"
+    }
+  },
+  {
+    "id": "trophy/id_035/name",
+    "source_file": "sce_sys/trophy/NPWR06848_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy.name",
+    "jp": "シズラーの至宝",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "1fa1a59b3e2c144f",
+    "meta": {
+      "trophy_id": "035",
+      "xml_tag": "name"
+    }
+  },
+  {
+    "id": "trophy/id_035/detail",
+    "source_file": "sce_sys/trophy/NPWR06848_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy.detail",
+    "jp": "ＢＬＡＤＥ－ＳＩＺ、ＲＡＳ－ＣＨＡＩＮ、Ｉ－ＬＩＬＩ－ＴＨのいずれかを手に入れました。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "2f544e4a526b229e",
+    "meta": {
+      "trophy_id": "035",
+      "xml_tag": "detail"
+    }
+  },
+  {
+    "id": "trophy/id_036/name",
+    "source_file": "sce_sys/trophy/NPWR06848_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy.name",
+    "jp": "妖刀村正",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "9b4c6fd0be5aacd7",
+    "meta": {
+      "trophy_id": "036",
+      "xml_tag": "name"
+    }
+  },
+  {
+    "id": "trophy/id_036/detail",
+    "source_file": "sce_sys/trophy/NPWR06848_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy.detail",
+    "jp": "村正を手に入れました。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "5abbb67e4106d851",
+    "meta": {
+      "trophy_id": "036",
+      "xml_tag": "detail"
+    }
+  },
+  {
+    "id": "trophy/id_037/name",
+    "source_file": "sce_sys/trophy/NPWR06848_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy.name",
+    "jp": "機械じかけの妖刀",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "e8cc6300cdd6463e",
+    "meta": {
+      "trophy_id": "037",
+      "xml_tag": "name"
+    }
+  },
+  {
+    "id": "trophy/id_037/detail",
+    "source_file": "sce_sys/trophy/NPWR06848_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy.detail",
+    "jp": "クドウムラマサ（もしくは改）を手に入れました。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "8dc02beca4ff6b16",
+    "meta": {
+      "trophy_id": "037",
+      "xml_tag": "detail"
+    }
+  },
+  {
+    "id": "trophy/id_038/name",
+    "source_file": "sce_sys/trophy/NPWR06848_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy.name",
+    "jp": "Ｂｅｗｉｔｃｈｅｄ　Ｓｗｏｒｄ",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "28e87ecf1c96fec5",
+    "meta": {
+      "trophy_id": "038",
+      "xml_tag": "name"
+    }
+  },
+  {
+    "id": "trophy/id_038/detail",
+    "source_file": "sce_sys/trophy/NPWR06848_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy.detail",
+    "jp": "ＭＵＲＡＭＡＳＡを手に入れました。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "d6220bc65478304d",
+    "meta": {
+      "trophy_id": "038",
+      "xml_tag": "detail"
+    }
+  },
+  {
+    "id": "trophy/id_039/name",
+    "source_file": "sce_sys/trophy/NPWR06848_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy.name",
+    "jp": "究極のＭＵＲＡＭＡＳＡ",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "e0482491d1c38860",
+    "meta": {
+      "trophy_id": "039",
+      "xml_tag": "name"
+    }
+  },
+  {
+    "id": "trophy/id_039/detail",
+    "source_file": "sce_sys/trophy/NPWR06848_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy.detail",
+    "jp": "ＭＵＲＡＭＡＳＡ天を手に入れました。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "9d3f685808b5c969",
+    "meta": {
+      "trophy_id": "039",
+      "xml_tag": "detail"
+    }
+  },
+  {
+    "id": "trophy/id_040/name",
+    "source_file": "sce_sys/trophy/NPWR06848_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy.name",
+    "jp": "バルキリアスコレクター",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "7a5ccc4c347719f7",
+    "meta": {
+      "trophy_id": "040",
+      "xml_tag": "name"
+    }
+  },
+  {
+    "id": "trophy/id_040/detail",
+    "source_file": "sce_sys/trophy/NPWR06848_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy.detail",
+    "jp": "３種類のバルキリアスを手に入れました。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "9858eea15d72c881",
+    "meta": {
+      "trophy_id": "040",
+      "xml_tag": "detail"
+    }
+  },
+  {
+    "id": "trophy/id_041/name",
+    "source_file": "sce_sys/trophy/NPWR06848_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy.name",
+    "jp": "Ｉ　ＬＯＶＥ　ＭＵＲＰＨＹ’Ｓ！！",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "8bd7891396a778ba",
+    "meta": {
+      "trophy_id": "041",
+      "xml_tag": "name"
+    }
+  },
+  {
+    "id": "trophy/id_041/detail",
+    "source_file": "sce_sys/trophy/NPWR06848_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy.detail",
+    "jp": "マーフィーズボンとマーフィークロスを手に入れました。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "d46124b666218d3e",
+    "meta": {
+      "trophy_id": "041",
+      "xml_tag": "detail"
+    }
+  },
+  {
+    "id": "trophy/id_042/name",
+    "source_file": "sce_sys/trophy/NPWR06848_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy.name",
+    "jp": "マテリアルマスター",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "f0ab0e4b11f8b748",
+    "meta": {
+      "trophy_id": "042",
+      "xml_tag": "name"
+    }
+  },
+  {
+    "id": "trophy/id_042/detail",
+    "source_file": "sce_sys/trophy/NPWR06848_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy.detail",
+    "jp": "ＭＴスキンⅥ、ＭＴメタルⅥ、ＭＴファイバーⅥ、ＭＴゲノムⅥ、ＭＴスターを手に入れました。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "c9eddfda32c72755",
+    "meta": {
+      "trophy_id": "042",
+      "xml_tag": "detail"
+    }
+  },
+  {
+    "id": "trophy/id_043/name",
+    "source_file": "sce_sys/trophy/NPWR06848_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy.name",
+    "jp": "メリークリスマス♪",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "5301e3034c9ce01a",
+    "meta": {
+      "trophy_id": "043",
+      "xml_tag": "name"
+    }
+  },
+  {
+    "id": "trophy/id_043/detail",
+    "source_file": "sce_sys/trophy/NPWR06848_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy.detail",
+    "jp": "サンタ装備６種を手に入れました。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "744fd214390b817a",
+    "meta": {
+      "trophy_id": "043",
+      "xml_tag": "detail"
+    }
+  },
+  {
+    "id": "trophy/id_044/name",
+    "source_file": "sce_sys/trophy/NPWR06848_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy.name",
+    "jp": "やっぱりネコが好き",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "c939aeda210517ab",
+    "meta": {
+      "trophy_id": "044",
+      "xml_tag": "name"
+    }
+  },
+  {
+    "id": "trophy/id_044/detail",
+    "source_file": "sce_sys/trophy/NPWR06848_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy.detail",
+    "jp": "ネコ装備を５種手に入れました。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "557745932bbfe443",
+    "meta": {
+      "trophy_id": "044",
+      "xml_tag": "detail"
+    }
+  },
+  {
+    "id": "trophy/id_045/name",
+    "source_file": "sce_sys/trophy/NPWR06848_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy.name",
+    "jp": "下着？　いいえ戦闘服です",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "7324c855b4fdcbc1",
+    "meta": {
+      "trophy_id": "045",
+      "xml_tag": "name"
+    }
+  },
+  {
+    "id": "trophy/id_045/detail",
+    "source_file": "sce_sys/trophy/NPWR06848_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy.detail",
+    "jp": "下着装備を４種手に入れました。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "64fc57b69a4c35a6",
+    "meta": {
+      "trophy_id": "045",
+      "xml_tag": "detail"
+    }
+  },
+  {
+    "id": "trophy/id_046/name",
+    "source_file": "sce_sys/trophy/NPWR06848_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy.name",
+    "jp": "円卓の生徒",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "8d251dc8a942fa5c",
+    "meta": {
+      "trophy_id": "046",
+      "xml_tag": "name"
+    }
+  },
+  {
+    "id": "trophy/id_046/detail",
+    "source_file": "sce_sys/trophy/NPWR06848_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy.detail",
+    "jp": "コラボイベント「円卓の生徒」を完了しました。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "018986733d1945cf",
+    "meta": {
+      "trophy_id": "046",
+      "xml_tag": "detail"
+    }
+  },
+  {
+    "id": "trophy/id_047/name",
+    "source_file": "sce_sys/trophy/NPWR06848_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy.name",
+    "jp": "虹色☆４２７解散",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "9232fda3ff0927bd",
+    "meta": {
+      "trophy_id": "047",
+      "xml_tag": "name"
+    }
+  },
+  {
+    "id": "trophy/id_047/detail",
+    "source_file": "sce_sys/trophy/NPWR06848_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy.detail",
+    "jp": "任務「水無瀬シズナ捜索指令」を完了しました。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "e989f02417e080e9",
+    "meta": {
+      "trophy_id": "047",
+      "xml_tag": "detail"
+    }
+  },
+  {
+    "id": "trophy/id_048/name",
+    "source_file": "sce_sys/trophy/NPWR06848_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy.name",
+    "jp": "∞に挑んだ者",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "5abc9053a63ac204",
+    "meta": {
+      "trophy_id": "048",
+      "xml_tag": "name"
+    }
+  },
+  {
+    "id": "trophy/id_048/detail",
+    "source_file": "sce_sys/trophy/NPWR06848_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy.detail",
+    "jp": "∞モードでゲームをクリアしました。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "6facbc18d5dfc06a",
+    "meta": {
+      "trophy_id": "048",
+      "xml_tag": "detail"
+    }
+  },
+  {
+    "id": "trophy/id_049/name",
+    "source_file": "sce_sys/trophy/NPWR06848_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy.name",
+    "jp": "∞の秘宝",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "5b73c1eec3217ca8",
+    "meta": {
+      "trophy_id": "049",
+      "xml_tag": "name"
+    }
+  },
+  {
+    "id": "trophy/id_049/detail",
+    "source_file": "sce_sys/trophy/NPWR06848_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy.detail",
+    "jp": "∞モード限定の装備を4種手に入れました。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "78efff5f3d939a3d",
+    "meta": {
+      "trophy_id": "049",
+      "xml_tag": "detail"
+    }
+  },
+  {
+    "id": "param_sfo/IMPORT_SAVEDATA_INFO",
+    "source_file": "sce_sys/param.sfo",
+    "category": "param_sfo",
+    "jp": "「東京新世録オペレーションアビス」のセーブデータがあると、素敵なプレゼントがもらえます。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 135,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "fef84f2c705bcea1",
+    "meta": {
+      "key": "IMPORT_SAVEDATA_INFO",
+      "max_bytes": 136
+    }
+  },
+  {
+    "id": "param_sfo/STITLE",
+    "source_file": "sce_sys/param.sfo",
+    "category": "param_sfo",
+    "jp": "X-BLOOD ∞\nULTIMATE",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 51,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [
+      "\n"
+    ],
+    "jp_sha256": "fe6ab8cbf2c9c7e0",
+    "meta": {
+      "key": "STITLE",
+      "max_bytes": 52
+    }
+  },
+  {
+    "id": "param_sfo/TITLE",
+    "source_file": "sce_sys/param.sfo",
+    "category": "param_sfo",
+    "jp": "迷宮クロスブラッド インフィニティ ULTIMATE",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 127,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "b149548555e954e7",
+    "meta": {
+      "key": "TITLE",
+      "max_bytes": 128
+    }
+  }
+]

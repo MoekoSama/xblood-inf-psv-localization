@@ -1,0 +1,383 @@
+{
+  "master_sha256": "0ec02bc17aa23b6379342a666b1530be5207d82bab99f60084af9fce2b5dbe4f",
+  "rows": 41598,
+  "unique_ids": 41598,
+  "unique_jp": 25878,
+  "nonempty_zh": 0,
+  "split_exact": true,
+  "bad_hashes": 0,
+  "trophy_sfm_exact": true,
+  "param_sfo_exact": true,
+  "eboot_ui_exact": true,
+  "race": {
+    "identical_english_names_written": 8,
+    "changed_offsets": [
+      47,
+      233,
+      419,
+      605,
+      791,
+      977,
+      1163,
+      1349
+    ],
+    "rows": [
+      {
+        "id": "tablepack/race.dat/row_0000/desc",
+        "offset": 56,
+        "first_bytes": "81798aee",
+        "current_prefix": "y基礎防御値（ＡＣ）",
+        "corrected_prefix": "【基礎防御値（ＡＣ）",
+        "raw_attributes": "09 08 08 09 08 08 32 07 04",
+        "changed_offset": 47,
+        "before": 9,
+        "after": 0
+      },
+      {
+        "id": "tablepack/race.dat/row_0001/desc",
+        "offset": 242,
+        "first_bytes": "81798aee",
+        "current_prefix": "y基礎防御値（ＡＣ）",
+        "corrected_prefix": "【基礎防御値（ＡＣ）",
+        "raw_attributes": "07 0a 0a 07 08 08 32 06 03",
+        "changed_offset": 233,
+        "before": 7,
+        "after": 0
+      },
+      {
+        "id": "tablepack/race.dat/row_0002/desc",
+        "offset": 428,
+        "first_bytes": "81798aee",
+        "current_prefix": "y基礎防御値（ＡＣ）",
+        "corrected_prefix": "【基礎防御値（ＡＣ）",
+        "raw_attributes": "09 07 05 09 0d 07 32 04 04",
+        "changed_offset": 419,
+        "before": 9,
+        "after": 0
+      },
+      {
+        "id": "tablepack/race.dat/row_0003/desc",
+        "offset": 614,
+        "first_bytes": "81798aee",
+        "current_prefix": "y基礎防御値（ＡＣ）",
+        "corrected_prefix": "【基礎防御値（ＡＣ）",
+        "raw_attributes": "0d 06 05 0d 06 07 32 0a 05",
+        "changed_offset": 605,
+        "before": 13,
+        "after": 0
+      },
+      {
+        "id": "tablepack/race.dat/row_0004/desc",
+        "offset": 800,
+        "first_bytes": "81798aee",
+        "current_prefix": "y基礎防御値（ＡＣ）",
+        "corrected_prefix": "【基礎防御値（ＡＣ）",
+        "raw_attributes": "06 0d 08 06 08 09 32 08 02",
+        "changed_offset": 791,
+        "before": 6,
+        "after": 0
+      },
+      {
+        "id": "tablepack/race.dat/row_0005/desc",
+        "offset": 986,
+        "first_bytes": "81798aee",
+        "current_prefix": "y基礎防御値（ＡＣ）",
+        "corrected_prefix": "【基礎防御値（ＡＣ）",
+        "raw_attributes": "07 06 06 07 0b 0d 32 05 03",
+        "changed_offset": 977,
+        "before": 7,
+        "after": 0
+      },
+      {
+        "id": "tablepack/race.dat/row_0006/desc",
+        "offset": 1172,
+        "first_bytes": "81798aee",
+        "current_prefix": "y基礎防御値（ＡＣ）",
+        "corrected_prefix": "【基礎防御値（ＡＣ）",
+        "raw_attributes": "06 08 0d 06 06 0b 32 09 02",
+        "changed_offset": 1163,
+        "before": 6,
+        "after": 0
+      },
+      {
+        "id": "tablepack/race.dat/row_0007/desc",
+        "offset": 1358,
+        "first_bytes": "81798aee",
+        "current_prefix": "y基礎防御値（ＡＣ）",
+        "corrected_prefix": "【基礎防御値（ＡＣ）",
+        "raw_attributes": "08 08 08 08 0c 06 32 03 04",
+        "changed_offset": 1349,
+        "before": 8,
+        "after": 0
+      }
+    ]
+  },
+  "empty_identity": {
+    "script": true,
+    "tablepack": true,
+    "event_information": true,
+    "event_tutorial": true,
+    "strtbl": true,
+    "eboot": true
+  },
+  "supplement": {
+    "table_animation.lod": {
+      "header": 30,
+      "parm": 30,
+      "physical": 31,
+      "jp_per_column": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "strict_parser_error": "Trailing bytes in GPD: 1527 != 1557"
+    },
+    "table_bgm.gpd": {
+      "header": 76,
+      "parm": 76,
+      "physical": 76,
+      "jp_per_column": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        61
+      ],
+      "strict_parser_error": null
+    },
+    "table_debugparam.gpd": {
+      "header": 99,
+      "parm": 99,
+      "physical": 99,
+      "jp_per_column": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        2
+      ],
+      "strict_parser_error": null
+    },
+    "table_layout.lod": {
+      "header": 2806,
+      "parm": 2806,
+      "physical": 2806,
+      "jp_per_column": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "strict_parser_error": null
+    },
+    "table_layout_.lod": {
+      "header": 2999,
+      "parm": 3000,
+      "physical": 3000,
+      "jp_per_column": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "strict_parser_error": "GPD row count mismatch: 3000 != 2999"
+    },
+    "table_se.gpd": {
+      "header": 483,
+      "parm": 483,
+      "physical": 483,
+      "jp_per_column": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        415
+      ],
+      "strict_parser_error": null
+    },
+    "table_strtbl.gpd": {
+      "header": 1833,
+      "parm": 1833,
+      "physical": 1833,
+      "jp_per_column": [
+        0,
+        0,
+        1793
+      ],
+      "strict_parser_error": null
+    },
+    "table_texparts.lod": {
+      "header": 900,
+      "parm": 900,
+      "physical": 901,
+      "jp_per_column": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        702
+      ],
+      "strict_parser_error": "Trailing bytes in GPD: 75593 != 75626"
+    },
+    "table_voice.gpd": {
+      "header": 703,
+      "parm": 703,
+      "physical": 703,
+      "jp_per_column": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        703
+      ],
+      "strict_parser_error": null
+    }
+  },
+  "flags": {
+    "rows": 703,
+    "nonempty": 703,
+    "jp": 653
+  },
+  "font": {
+    "asymmetric_original": 3,
+    "asymmetric_demo": 2687,
+    "affected_utf8": {
+      "凍": {
+        "mapping": [
+          "0xf6a2",
+          "龛"
+        ],
+        "records": [
+          "table_strtbl/row_0436/MSG_BTL_EM_ATTACK_288",
+          "table_strtbl/row_0965/MSG_LIBMES_MOSTER_174"
+        ]
+      },
+      "－": {
+        "mapping": [
+          "0x81af",
+          "唉"
+        ],
+        "records": [
+          "table_strtbl/row_0084/MSG_BTL_CHEST_WOOD",
+          "table_strtbl/row_0085/MSG_BTL_CHEST_IRON",
+          "table_strtbl/row_0086/MSG_BTL_CHEST_BRONZE",
+          "table_strtbl/row_0087/MSG_BTL_CHEST_SILVER",
+          "table_strtbl/row_0088/MSG_BTL_CHEST_GOLD",
+          "table_strtbl/row_0972/MSG_LIBMES_MOSTER_181",
+          "table_strtbl/row_1636/MSG_SEND_WARE",
+          "table_strtbl/row_1637/MSG_SEND_DUST",
+          "eboot/0x1b66e0"
+        ]
+      }
+    },
+    "coverage": {
+      "fontdata_font01.exp": {
+        "target_pass": 6790,
+        "cp932_missing": [
+          "　"
+        ]
+      },
+      "fontdata_font02.exp": {
+        "target_pass": 6790,
+        "cp932_missing": [
+          "　"
+        ]
+      },
+      "fontdata_font06.exp": {
+        "target_pass": 6790,
+        "cp932_missing": [
+          "　"
+        ]
+      }
+    }
+  },
+  "eboot_padding_probe": {
+    "before": "00000000",
+    "after": "37383900"
+  },
+  "controls": {
+    "party_or_name": {
+      "pattern": "@y",
+      "records": 179,
+      "occurrences": 179,
+      "example": "event_script/0x01000001/rec_00546_op55",
+      "changed_passes": true
+    },
+    "number": {
+      "pattern": "@n",
+      "records": 152,
+      "occurrences": 152,
+      "example": "event_script/0x0100000d/rec_00658_op55",
+      "changed_passes": true
+    },
+    "r_prefix": {
+      "pattern": "@r[0-9]?",
+      "records": 41,
+      "occurrences": 61,
+      "example": "table_strtbl/row_1407/MSG_CAREER_TITLE",
+      "changed_passes": true
+    },
+    "percent_color": {
+      "pattern": "%\\dr",
+      "records": 8,
+      "occurrences": 21,
+      "example": "table_strtbl/row_1359/MSG_SYS_PRSETEXITHELP",
+      "changed_passes": true
+    },
+    "dynamic_color": {
+      "pattern": "@%dr",
+      "records": 34,
+      "occurrences": 34,
+      "example": "eboot/0x1adf68",
+      "changed_passes": true
+    },
+    "newline": {
+      "pattern": "\\n",
+      "records": 3344,
+      "occurrences": 4406,
+      "example": "tablepack/board.dat/row_0000/desc",
+      "changed_passes": true
+    }
+  },
+  "translation_probes": {
+    "duplicate_last_wins": {
+      "test": "last"
+    },
+    "nul_accepted": true,
+    "altered_jp_accepted": true,
+    "unhandled_ids": 105
+  },
+  "native_modes": {
+    "('P', False)": 5,
+    "('RGBA', True)": 3,
+    "('P', True)": 2,
+    "('RGB', False)": 94
+  }
+}

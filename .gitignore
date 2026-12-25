@@ -1,0 +1,76 @@
+# Copyrighted PSV game packages, binaries, fonts, and raw data (NEVER commit)
+*.pac
+*.psarc
+*.bin
+*.self
+*.suprx
+*.sprx
+*.exg
+*.efc
+*.exp
+*.tbl
+*.hed
+*.dat
+*.gpd
+*.lod
+*.fpo
+*.vpo
+*.at9
+*.vag
+*.bnk
+*.trp
+*.sfo
+*.iso
+*.vpk
+*.ttf
+*.otf
+*.ttc
+
+# Exported media assets
+*.png
+*.jpg
+*.jpeg
+*.bmp
+*.tga
+*.dds
+*.mp4
+*.avi
+*.wmv
+*.wav
+*.ogg
+
+# Compiled binaries and reverse-engineering dumps
+*.exe
+*.dll
+*.pdb
+*.obj
+*.o
+*.so
+
+# Secrets and local environment overrides
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+*secret*
+*token*
+credentials.json
+
+# Large reproducible derived outputs
+outputs/
+build/
+analysis/image_manifest.json
+all_text_zh_jp.json
+
+# Python / OS / IDE caches
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+tmp/
+_tmp*/

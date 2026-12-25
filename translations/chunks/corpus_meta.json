@@ -1,0 +1,148 @@
+{
+  "schema_version": "1.1",
+  "game": {
+    "title": "迷宮クロスブラッド インフィニティ ULTIMATE",
+    "title_id": "PCSG00398",
+    "content_id": "JP0745-PCSG00398_00-XBLOODINFINITY01",
+    "version": "01.00"
+  },
+  "total_records": 41600,
+  "total_unique_jp": 25880,
+  "total_jp_chars": 516390,
+  "total_locked": 43,
+  "sources": {
+    "event_script": {
+      "records": 18897,
+      "unique_jp": 11566,
+      "jp_chars": 232063,
+      "locked": 0,
+      "rebuild_supported": true
+    },
+    "tablepack_item": {
+      "records": 5461,
+      "unique_jp": 2144,
+      "jp_chars": 52373,
+      "locked": 0,
+      "rebuild_supported": true
+    },
+    "tablepack_spell": {
+      "records": 236,
+      "unique_jp": 234,
+      "jp_chars": 3783,
+      "locked": 0,
+      "rebuild_supported": true
+    },
+    "tablepack_enemy": {
+      "records": 1311,
+      "unique_jp": 775,
+      "jp_chars": 9586,
+      "locked": 0,
+      "rebuild_supported": true
+    },
+    "tablepack_board": {
+      "records": 260,
+      "unique_jp": 215,
+      "jp_chars": 6567,
+      "locked": 0,
+      "rebuild_supported": true
+    },
+    "tablepack_talkmes": {
+      "records": 2452,
+      "unique_jp": 1678,
+      "jp_chars": 27755,
+      "locked": 0,
+      "rebuild_supported": true
+    },
+    "tablepack_enemytalk": {
+      "records": 2903,
+      "unique_jp": 1154,
+      "jp_chars": 27871,
+      "locked": 0,
+      "rebuild_supported": true
+    },
+    "tablepack_job": {
+      "records": 92,
+      "unique_jp": 82,
+      "jp_chars": 2273,
+      "locked": 0,
+      "rebuild_supported": true
+    },
+    "tablepack_race": {
+      "records": 32,
+      "unique_jp": 32,
+      "jp_chars": 600,
+      "locked": 8,
+      "rebuild_supported": true
+    },
+    "tablepack_floor": {
+      "records": 294,
+      "unique_jp": 123,
+      "jp_chars": 1453,
+      "locked": 0,
+      "rebuild_supported": true
+    },
+    "tablepack_preset": {
+      "records": 4080,
+      "unique_jp": 2960,
+      "jp_chars": 10828,
+      "locked": 0,
+      "rebuild_supported": true
+    },
+    "tablepack_presetalign": {
+      "records": 150,
+      "unique_jp": 150,
+      "jp_chars": 594,
+      "locked": 0,
+      "rebuild_supported": true
+    },
+    "tablepack_spIcon": {
+      "records": 64,
+      "unique_jp": 64,
+      "jp_chars": 412,
+      "locked": 0,
+      "rebuild_supported": true
+    },
+    "event_information": {
+      "records": 642,
+      "unique_jp": 455,
+      "jp_chars": 17752,
+      "locked": 0,
+      "rebuild_supported": true
+    },
+    "event_tutorial": {
+      "records": 579,
+      "unique_jp": 575,
+      "jp_chars": 16480,
+      "locked": 0,
+      "rebuild_supported": true
+    },
+    "table_strtbl": {
+      "records": 1804,
+      "unique_jp": 1769,
+      "jp_chars": 89345,
+      "locked": 0,
+      "rebuild_supported": true
+    },
+    "eboot_ui": {
+      "records": 2238,
+      "unique_jp": 2027,
+      "jp_chars": 15045,
+      "locked": 35,
+      "rebuild_supported": true
+    },
+    "trophy_sfm": {
+      "records": 102,
+      "unique_jp": 102,
+      "jp_chars": 1522,
+      "locked": 0,
+      "rebuild_supported": false
+    },
+    "param_sfo": {
+      "records": 3,
+      "unique_jp": 3,
+      "jp_chars": 88,
+      "locked": 0,
+      "rebuild_supported": false
+    }
+  }
+}

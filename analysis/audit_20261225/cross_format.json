@@ -1,0 +1,29 @@
+{
+  "summary": {
+    "equal_canvas": 19,
+    "silhouette_iou_gt_90": 1373,
+    "exact_including_hidden": 0,
+    "exact_visible": 0,
+    "alpha_exact": 11,
+    "rgb_better_than_swap": 1652,
+    "rgb_worse_than_swap": 0,
+    "pairs": 1652,
+    "unique_loose": 396,
+    "unique_rgba_all": 6670,
+    "duplicate_groups": 555
+  },
+  "transparent": [
+    "e:\\Gemini\\pcsg00398-xblood-inf\\outputs\\images\\ypac_exg\\avatar_avatar\\AvatarData\\A02_010M1.png",
+    "e:\\Gemini\\pcsg00398-xblood-inf\\outputs\\images\\ypac_exg\\avatar_avatar\\AvatarData\\A02_010M2.png",
+    "e:\\Gemini\\pcsg00398-xblood-inf\\outputs\\images\\ypac_exg\\avatar_avatar\\AvatarData\\A02_010M3.png",
+    "e:\\Gemini\\pcsg00398-xblood-inf\\outputs\\images\\ypac_exg\\avatar_avatar\\AvatarData\\A02_010M4.png",
+    "e:\\Gemini\\pcsg00398-xblood-inf\\outputs\\images\\ypac_exg\\avatar_avatar\\AvatarData\\A02_010M5.png",
+    "e:\\Gemini\\pcsg00398-xblood-inf\\outputs\\images\\ypac_exg\\avatar_avatar\\AvatarData\\A02_010M6.png",
+    "e:\\Gemini\\pcsg00398-xblood-inf\\outputs\\images\\ypac_exg\\avatar_avatar\\AvatarData\\A02_010M7.png",
+    "e:\\Gemini\\pcsg00398-xblood-inf\\outputs\\images\\ypac_exg\\avatar_avatar\\AvatarData\\A02_010M8.png",
+    "e:\\Gemini\\pcsg00398-xblood-inf\\outputs\\images\\ypac_exg\\avatar_avatar\\AvatarData\\A02_010M9.png",
+    "e:\\Gemini\\pcsg00398-xblood-inf\\outputs\\images\\ypac_exg\\avatar_avatar\\AvatarData\\A02_010MA.png",
+    "e:\\Gemini\\pcsg00398-xblood-inf\\outputs\\images\\ypac_exg\\avatar_avatar\\AvatarData\\E14_027F_f01.png",
+    "e:\\Gemini\\pcsg00398-xblood-inf\\outputs\\images\\ypac_exg\\avatar_avatar\\AvatarData\\E14_028F_f01.png"
+  ]
+}

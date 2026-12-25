@@ -1,0 +1,79 @@
+{
+  "psarc_v14": {
+    "status": "PASS",
+    "orig_entries": 2260,
+    "orig_md5_failures": 0,
+    "mini_pack_roundtrip_entries": 6,
+    "mini_pack_bytes": 207221
+  },
+  "ypac_v1_v2": {
+    "status": "PASS",
+    "tested_v1": "graphic_itemiconpack_itemicon",
+    "tested_v2": "table_tablepack"
+  },
+  "token_lzss": {
+    "status": "PASS",
+    "samples": [
+      {
+        "file": "item.dat",
+        "plain": 480680,
+        "orig_comp": 97252,
+        "rebuilt_comp": 104514
+      },
+      {
+        "file": "spell.dat",
+        "plain": 23800,
+        "orig_comp": 6706,
+        "rebuilt_comp": 6474
+      },
+      {
+        "file": "alchemy.dat",
+        "plain": 26760,
+        "orig_comp": 14684,
+        "rebuilt_comp": 13478
+      },
+      {
+        "file": "enemy.dat",
+        "plain": 349860,
+        "orig_comp": 51868,
+        "rebuilt_comp": 52126
+      },
+      {
+        "file": "board.dat",
+        "plain": 29900,
+        "orig_comp": 7944,
+        "rebuilt_comp": 7866
+      }
+    ]
+  },
+  "text_chinese_injection": {
+    "status": "PASS",
+    "verified_targets": [
+      "event_script.dat",
+      "table_tablepack.dat (item+board)",
+      "event_information.dat",
+      "event_tutorial.dat",
+      "table_strtbl.gpd",
+      "eboot.bin"
+    ],
+    "verified_controls_and_collision_chars": true
+  },
+  "image_pipeline": {
+    "status": "PASS",
+    "checks": {
+      "fmt0_multiframe_lossless": "PASS (byte-identical)",
+      "fmt7_alpha_palette_preserved": "PASS (pixel-identical RGBA)",
+      "fmt7_edited_requantized_alpha": "PASS (mean_channel_err=0.322)",
+      "fmt0_cropped_ypac_lossless": "PASS (byte-identical)",
+      "extracted_png_audit": "PASS (8180 PNGs present & non-empty)"
+    }
+  },
+  "font_pipeline": {
+    "status": "PASS",
+    "checks": {
+      "fontdata_font01.exp": "PASS (6790/6790 chars, total_glyphs=11189)",
+      "fontdata_font02.exp": "PASS (6790/6790 chars, total_glyphs=11189)",
+      "fontdata_font06.exp": "PASS (6790/6790 chars, total_glyphs=11189)"
+    }
+  }
+}

@@ -1,0 +1,282 @@
+{
+  "counts": {
+    "loose_exg_files": 1066,
+    "exg_frames": 8076,
+    "fmt_0_f2_0": 2238,
+    "bgra_row_padding": 0,
+    "rgba_compared": 8076,
+    "fmt_7_f2_0": 144,
+    "bmp_top_down": 5833,
+    "bmp_width_padded": 364,
+    "bmp_row_padding": 0,
+    "fmt_0_f2_1": 5,
+    "fmt_7_f2_1": 5689,
+    "header_crop_outside_canvas": 364,
+    "decoded_vs_crop_size": 364,
+    "bgra_tail_frames": 956,
+    "bgra_tail_bytes_8": 595,
+    "bgra_nonzero_tail": 529,
+    "bgra_tail_bytes_4": 183,
+    "ypac_exg_files": 5195,
+    "fully_transparent_frames": 12,
+    "nonzero_crop_offset": 1369,
+    "bgra_tail_bytes_12": 178,
+    "exg_container_tail": 539,
+    "sce_sys_png": 53,
+    "native_byte_equal": 104,
+    "trophy_png": 51
+  },
+  "manifest_rows": 8180,
+  "expected_outputs": 8180,
+  "actual_pngs": 8180,
+  "errors": [],
+  "samples": {
+    "multi": [
+      "E:\\Gemini\\pcsg00398-xblood-inf\\outputs\\images\\loose_exg\\graphic_comtex_f00.png",
+      "E:\\Gemini\\pcsg00398-xblood-inf\\outputs\\images\\loose_exg\\graphic_comtex_f01.png",
+      "E:\\Gemini\\pcsg00398-xblood-inf\\outputs\\images\\loose_exg\\graphic_comtex_f02.png",
+      "E:\\Gemini\\pcsg00398-xblood-inf\\outputs\\images\\loose_exg\\graphic_comtex_f03.png",
+      "E:\\Gemini\\pcsg00398-xblood-inf\\outputs\\images\\loose_exg\\graphic_comtex_f04.png"
+    ],
+    "header_crop_outside": [
+      "E:\\Gemini\\pcsg00398-xblood-inf\\outputs\\images\\loose_exg\\graphic_em_en_001.png",
+      "E:\\Gemini\\pcsg00398-xblood-inf\\outputs\\images\\loose_exg\\graphic_em_en_002.png",
+      "E:\\Gemini\\pcsg00398-xblood-inf\\outputs\\images\\loose_exg\\graphic_em_en_003.png",
+      "E:\\Gemini\\pcsg00398-xblood-inf\\outputs\\images\\loose_exg\\graphic_em_en_004.png",
+      "E:\\Gemini\\pcsg00398-xblood-inf\\outputs\\images\\loose_exg\\graphic_em_en_005.png"
+    ],
+    "bmp_width": [
+      {
+        "path": "E:\\Gemini\\pcsg00398-xblood-inf\\outputs\\images\\loose_exg\\graphic_em_en_001.png",
+        "bmp_width": 252,
+        "logical_width": 250,
+        "pitch": 252
+      },
+      {
+        "path": "E:\\Gemini\\pcsg00398-xblood-inf\\outputs\\images\\loose_exg\\graphic_em_en_002.png",
+        "bmp_width": 252,
+        "logical_width": 250,
+        "pitch": 252
+      },
+      {
+        "path": "E:\\Gemini\\pcsg00398-xblood-inf\\outputs\\images\\loose_exg\\graphic_em_en_003.png",
+        "bmp_width": 252,
+        "logical_width": 250,
+        "pitch": 252
+      },
+      {
+        "path": "E:\\Gemini\\pcsg00398-xblood-inf\\outputs\\images\\loose_exg\\graphic_em_en_004.png",
+        "bmp_width": 252,
+        "logical_width": 250,
+        "pitch": 252
+      },
+      {
+        "path": "E:\\Gemini\\pcsg00398-xblood-inf\\outputs\\images\\loose_exg\\graphic_em_en_005.png",
+        "bmp_width": 252,
+        "logical_width": 250,
+        "pitch": 252
+      }
+    ],
+    "decoded_vs_crop_size": [
+      {
+        "path": "E:\\Gemini\\pcsg00398-xblood-inf\\outputs\\images\\loose_exg\\graphic_em_en_001.png",
+        "actual": [
+          250,
+          250
+        ],
+        "crop": [
+          252,
+          250
+        ]
+      },
+      {
+        "path": "E:\\Gemini\\pcsg00398-xblood-inf\\outputs\\images\\loose_exg\\graphic_em_en_002.png",
+        "actual": [
+          250,
+          250
+        ],
+        "crop": [
+          252,
+          250
+        ]
+      },
+      {
+        "path": "E:\\Gemini\\pcsg00398-xblood-inf\\outputs\\images\\loose_exg\\graphic_em_en_003.png",
+        "actual": [
+          250,
+          250
+        ],
+        "crop": [
+          252,
+          250
+        ]
+      },
+      {
+        "path": "E:\\Gemini\\pcsg00398-xblood-inf\\outputs\\images\\loose_exg\\graphic_em_en_004.png",
+        "actual": [
+          250,
+          250
+        ],
+        "crop": [
+          252,
+          250
+        ]
+      },
+      {
+        "path": "E:\\Gemini\\pcsg00398-xblood-inf\\outputs\\images\\loose_exg\\graphic_em_en_005.png",
+        "actual": [
+          250,
+          500
+        ],
+        "crop": [
+          252,
+          500
+        ]
+      }
+    ],
+    "bgra_tail": [
+      {
+        "path": "E:\\Gemini\\pcsg00398-xblood-inf\\outputs\\images\\loose_exg\\graphic_icon_enemyicon_eni_161.png",
+        "bytes": 8,
+        "hex": "70220d0a2f616c70"
+      },
+      {
+        "path": "E:\\Gemini\\pcsg00398-xblood-inf\\outputs\\images\\loose_exg\\graphic_icon_enemyicon_eni_164.png",
+        "bytes": 8,
+        "hex": "70220d0a2f616c70"
+      },
+      {
+        "path": "E:\\Gemini\\pcsg00398-xblood-inf\\outputs\\images\\loose_exg\\graphic_icon_enemyicon_eni_167.png",
+        "bytes": 8,
+        "hex": "70220d0a2f616c70"
+      },
+      {
+        "path": "E:\\Gemini\\pcsg00398-xblood-inf\\outputs\\images\\loose_exg\\graphic_texture_cont00bg.png",
+        "bytes": 4,
+        "hex": "00000000"
+      },
+      {
+        "path": "E:\\Gemini\\pcsg00398-xblood-inf\\outputs\\images\\loose_exg\\graphic_texture_cont01bg.png",
+        "bytes": 4,
+        "hex": "00000000"
+      }
+    ],
+    "transparent": [
+      "E:\\Gemini\\pcsg00398-xblood-inf\\outputs\\images\\ypac_exg\\avatar_avatar\\AvatarData\\A02_010M1.png",
+      "E:\\Gemini\\pcsg00398-xblood-inf\\outputs\\images\\ypac_exg\\avatar_avatar\\AvatarData\\A02_010M2.png",
+      "E:\\Gemini\\pcsg00398-xblood-inf\\outputs\\images\\ypac_exg\\avatar_avatar\\AvatarData\\A02_010M3.png",
+      "E:\\Gemini\\pcsg00398-xblood-inf\\outputs\\images\\ypac_exg\\avatar_avatar\\AvatarData\\A02_010M4.png",
+      "E:\\Gemini\\pcsg00398-xblood-inf\\outputs\\images\\ypac_exg\\avatar_avatar\\AvatarData\\A02_010M5.png"
+    ],
+    "crop": [
+      {
+        "path": "E:\\Gemini\\pcsg00398-xblood-inf\\outputs\\images\\ypac_exg\\graphic_empack_emenc01\\GRAPHIC\\em\\en_001.png",
+        "canvas": [
+          249,
+          249
+        ],
+        "rect": [
+          70,
+          57,
+          104,
+          188
+        ]
+      },
+      {
+        "path": "E:\\Gemini\\pcsg00398-xblood-inf\\outputs\\images\\ypac_exg\\graphic_empack_emenc01\\GRAPHIC\\em\\en_002.png",
+        "canvas": [
+          249,
+          249
+        ],
+        "rect": [
+          63,
+          64,
+          120,
+          181
+        ]
+      },
+      {
+        "path": "E:\\Gemini\\pcsg00398-xblood-inf\\outputs\\images\\ypac_exg\\graphic_empack_emenc01\\GRAPHIC\\em\\en_003.png",
+        "canvas": [
+          249,
+          249
+        ],
+        "rect": [
+          84,
+          98,
+          81,
+          148
+        ]
+      },
+      {
+        "path": "E:\\Gemini\\pcsg00398-xblood-inf\\outputs\\images\\ypac_exg\\graphic_empack_emenc01\\GRAPHIC\\em\\en_040.png",
+        "canvas": [
+          249,
+          249
+        ],
+        "rect": [
+          93,
+          160,
+          74,
+          81
+        ]
+      },
+      {
+        "path": "E:\\Gemini\\pcsg00398-xblood-inf\\outputs\\images\\ypac_exg\\graphic_empack_emenc01\\GRAPHIC\\em\\en_126.png",
+        "canvas": [
+          249,
+          249
+        ],
+        "rect": [
+          50,
+          103,
+          145,
+          142
+        ]
+      }
+    ],
+    "container_tail": [
+      {
+        "entry": "itemicon\\avs_000.exg",
+        "container": "graphic_itemiconpack_itemicon.dat",
+        "bytes": 216,
+        "values": [
+          205
+        ]
+      },
+      {
+        "entry": "itemicon\\avs_001.exg",
+        "container": "graphic_itemiconpack_itemicon.dat",
+        "bytes": 216,
+        "values": [
+          205
+        ]
+      },
+      {
+        "entry": "itemicon\\avs_002.exg",
+        "container": "graphic_itemiconpack_itemicon.dat",
+        "bytes": 216,
+        "values": [
+          205
+        ]
+      },
+      {
+        "entry": "itemicon\\avs_003.exg",
+        "container": "graphic_itemiconpack_itemicon.dat",
+        "bytes": 216,
+        "values": [
+          205
+        ]
+      },
+      {
+        "entry": "itemicon\\avs_004.exg",
+        "container": "graphic_itemiconpack_itemicon.dat",
+        "bytes": 216,
+        "values": [
+          205
+        ]
+      }
+    ]
+  },
+  "scope": "Independent struct/numpy pixel reconstruction; PNG RGBA includes transparent RGB; no runtime rendering check."
+}

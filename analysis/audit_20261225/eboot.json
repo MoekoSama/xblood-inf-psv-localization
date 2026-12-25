@@ -1,0 +1,162 @@
+{
+  "path": "e:\\PSV游戏\\迷宫X血 无限\\decrypted_selfs\\PCSG00398\\eboot.bin",
+  "sha256": "ef479f0dd979cd7b2e3c872a37a7e5eeaac290875981b1cde012276175346c06",
+  "base": "0x80ffef20",
+  "indexed": 2236,
+  "debug": 24,
+  "indexed_offsets_with_aligned_hits": 1651,
+  "expanded": 1771,
+  "padding_hits": [
+    {
+      "id": "eboot/0x1aa670",
+      "original_bytes": 12,
+      "advertised": 19,
+      "possible_target": "0x1aa680",
+      "delta": 16,
+      "values_at": [
+        "0x1e25b0",
+        "0x1e25d0",
+        "0x1e25f0",
+        "0x1e2610",
+        "0x1e2630",
+        "0x1e263c",
+        "0x1e2648",
+        "0x1e2654"
+      ]
+    },
+    {
+      "id": "eboot/0x1aac08",
+      "original_bytes": 15,
+      "advertised": 19,
+      "possible_target": "0x1aac18",
+      "delta": 16,
+      "values_at": [
+        "0x1e2828",
+        "0x1e2844",
+        "0x1e285c"
+      ]
+    },
+    {
+      "id": "eboot/0x1ac9b8",
+      "original_bytes": 9,
+      "advertised": 15,
+      "possible_target": "0x1ac9c4",
+      "delta": 12,
+      "values_at": [
+        "0x1e2d68"
+      ]
+    },
+    {
+      "id": "eboot/0x1b00a4",
+      "original_bytes": 59,
+      "advertised": 63,
+      "possible_target": "0x1b00e0",
+      "delta": 60,
+      "values_at": [
+        "0x141390",
+        "0x173bcc",
+        "0x1e4294"
+      ]
+    },
+    {
+      "id": "eboot/0x1bcb20",
+      "original_bytes": 15,
+      "advertised": 19,
+      "possible_target": "0x1bcb30",
+      "delta": 16,
+      "values_at": [
+        "0x1eb7a4",
+        "0x1eb7a8"
+      ]
+    },
+    {
+      "id": "eboot/0x1be640",
+      "original_bytes": 24,
+      "advertised": 31,
+      "possible_target": "0x1be65c",
+      "delta": 28,
+      "values_at": [
+        "0x1ec408"
+      ]
+    }
+  ],
+  "candidate_types": {
+    "Selected ASCII candidate": 84,
+    "Symbol or non-ASCII": 88,
+    "Fullwidth alphanumeric": 130,
+    "Japanese suffix": 2
+  },
+  "extra_utf8_runs_2_or_more": [
+    [
+      "0x1bea48",
+      "迷宮クロスブラッド ∞ ULTIMATE"
+    ],
+    [
+      "0x1bf6e8",
+      "出入口"
+    ]
+  ],
+  "wide_heuristic": {
+    "utf-16le+0": [
+      [
+        "0x1c2f5c",
+        "ぁあぃいぅうぇえぉおかがきぎくぐけげこごさざしじすずせぜそぞ"
+      ],
+      [
+        "0x1c3018",
+        "ァアィイゥウェエォオカガキギクグケゲコゴサザシジスズセゼソゾ"
+      ],
+      [
+        "0x1e01ce",
+        "脘゙脘ゝ脘ァ脘"
+      ],
+      [
+        "0x1e8bea",
+        "脛い脛が脛ご脛だ脛と脛ば脛へ脛む脛れ脛ゐ脛゘脛゠脛ガ脛ジ脛ダ"
+      ]
+    ],
+    "utf-16le+1": [],
+    "utf-16be+0": [],
+    "utf-16be+1": [
+      [
+        "0x1c2f5d",
+        "あぃいぅうぇえぉおかがきぎくぐけげこごさざしじすずせぜそぞた"
+      ],
+      [
+        "0x1c3019",
+        "アィイゥウェエォオカガキギクグケゲコゴサザシジスズセゼソゾタ"
+      ],
+      [
+        "0x1f8d23",
+        "砬灌樁だ砬が樁゠砬灌樐"
+      ],
+      [
+        "0x203ee3",
+        "葯聩氁む葯ど氁ダ葯聩氀"
+      ]
+    ]
+  },
+  "cp932_kana_runs": [
+    [
+      "0x1c5cd5",
+      "きぁそぎゃゅめぴ"
+    ],
+    [
+      "0x1c5d25",
+      "ヮョリポ"
+    ]
+  ],
+  "quiz_alias_candidates": [
+    "eboot/0x1b226c",
+    "eboot/0x1b2334",
+    "eboot/0x1b2388",
+    "eboot/0x1b23f4",
+    "eboot/0x1b245c",
+    "eboot/0x1b24e4",
+    "eboot/0x1b2580",
+    "eboot/0x1b26dc",
+    "eboot/0x1b27ac",
+    "eboot/0x1b286c",
+    "eboot/0x1b2928"
+  ]
+}
